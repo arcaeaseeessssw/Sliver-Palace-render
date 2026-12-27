@@ -1,0 +1,8 @@
+file 'frames/nya_0278.png'
+file 'frames/nya_0293.png'
+file 'frames/nya_0315.png'
+file 'frames/nya_0335.png'
+file 'frames/nya_0359.png'
+file 'frames/nya_0365.png'
+file 'frames/nya_0375.png'
+file 'frames/nya_0391.png'

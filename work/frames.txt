@@ -1,0 +1,4 @@
+file '../01_Paws.png'
+file '../02_Smile.png'
+file '../03_Wink.png'
+file '../04_Laugh.png'
