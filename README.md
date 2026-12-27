@@ -1,4 +1,4 @@
-# Ashley Closer · Blender 工程
+# 仿白银之城渲染 · Blender 工程
 
 这是江旨涵的 Blender 建模与渲染项目，主题为灰姑娘角色的近景动作与表情展示。
 
@@ -18,3 +18,4 @@
 2. 下载 `Ashley_Closer.blend`。
 3. 在 Blender 中打开工程文件。
 4. 如果需要重新生成视频，可参考 `work/` 中的脚本和参数文件。
+
